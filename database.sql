@@ -1,8 +1,3 @@
--- ==========================================================
--- EMPLOYEE ATTENDANCE MANAGEMENT SYSTEM DATABASE
--- Import this file using phpMyAdmin.
--- ==========================================================
-
 -- Create the project database.
 CREATE DATABASE IF NOT EXISTS attendance_system
 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
