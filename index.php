@@ -1,21 +1,11 @@
 <?php
-/* ============================================================
-   EMPLOYEE ATTENDANCE MANAGEMENT SYSTEM
-   Beginner-friendly single-page PHP project.
-   All website pages, HTML, CSS and PHP logic are in this file.
-   MySQL database structure is provided in database.sql.
-   ============================================================ */
-
-// Start session so the admin login can be remembered.
-// This beginner demo uses a simple session for login status.
 session_start();
 
 // -------------------- DATABASE CONNECTION --------------------
-// Change username/password here if your MySQL settings are different.
 $host = "localhost";
 $dbname = "attendance_system";
 $dbuser = "root";
-$dbpass = "";
+$dbpass = "1234";
 
 try {
     // PDO connects PHP to the MySQL database.
@@ -27,13 +17,6 @@ try {
     );
 } catch (PDOException $error) {
     die("Database connection failed. Please check database.sql and db settings.");
-}
-
-// -------------------- HELPER FUNCTIONS --------------------
-
-// Safely display text in HTML to help prevent XSS attacks.
-function clean($value) {
-    return htmlspecialchars((string)$value, ENT_QUOTES, "UTF-8");
 }
 
 // Run a prepared SQL statement.
