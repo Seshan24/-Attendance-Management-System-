@@ -200,9 +200,10 @@ if ($page === "reports") {
         [$filterEmployee, $filterEmployee, $filterDepartment, $filterDepartment]
     )->fetchAll(PDO::FETCH_ASSOC);
 }
-
-// -------------------- HTML STARTS HERE --------------------
 ?>
+
+// -------------------- HTML Code With CSS --------------------
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
