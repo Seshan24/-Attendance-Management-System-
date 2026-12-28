@@ -2,7 +2,7 @@
   [![Follow me on GitHub](https://img.shields.io/github/followers/Seshan24?label=Follow%20me%20on%20GitHub&style=social)](https://github.com/Seshan24)
 
 ## 📂PROJECT STRUCTURE
-    attendance_system_single_page/
+    attendance_system/
     index.php       - All PHP logic, HTML pages and internal CSS.
     database.sql    - MySQL database and tables.
     README.txt      - Installation guide.
@@ -24,7 +24,7 @@
 5. Select Import.
 6. Choose database.sql from this project folder and click Import.
 7. Open this address:
-   http://localhost/attendance_system_single_page/
+   http://localhost/attendance_system/
    
 ## 🧾 DEFAULT LOGIN
 `
