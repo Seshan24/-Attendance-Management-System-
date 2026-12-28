@@ -2,12 +2,11 @@
   [![Follow me on GitHub](https://img.shields.io/github/followers/Seshan24?label=Follow%20me%20on%20GitHub&style=social)](https://github.com/Seshan24)
 
 ## 📂PROJECT STRUCTURE
------------------
 `attendance_system_single_page/
     index.php       - All PHP logic, HTML pages and internal CSS.
     database.sql    - MySQL database and tables.
-    README.txt      - Installation guide.
-` 
+    README.txt      - Installation guide.`
+
 ## 🛠️ TECHNOLOGIES
 `
 - HTML
