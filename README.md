@@ -1,22 +1,24 @@
-EMPLOYEE ATTENDANCE MANAGEMENT SYSTEM - SINGLE PAGE VERSION
+# Employee Attendance Management System
+  [![Follow me on GitHub](https://img.shields.io/github/followers/Seshan24?label=Follow%20me%20on%20GitHub&style=social)](https://github.com/Seshan24)
 
-PROJECT STRUCTURE
+## 📂PROJECT STRUCTURE
 -----------------
-attendance_system_single_page/
+`attendance_system_single_page/
     index.php       - All PHP logic, HTML pages and internal CSS.
     database.sql    - MySQL database and tables.
     README.txt      - Installation guide.
-
-TECHNOLOGIES
-------------
+` 
+## 🛠️ TECHNOLOGIES
+`
 - HTML
 - Internal CSS
 - PHP
 - MySQL
 - XAMPP / phpMyAdmin
+`
 
-INSTALLATION (XAMPP)
---------------------
+## 💾 INSTALLATION (XAMPP)
+`
 1. Install XAMPP.
 2. Start Apache and MySQL from the XAMPP Control Panel.
 3. Copy the attendance_system_single_page folder into:
@@ -26,14 +28,15 @@ INSTALLATION (XAMPP)
 6. Choose database.sql from this project folder and click Import.
 7. Open this address:
    http://localhost/attendance_system_single_page/
+`
 
-DEFAULT LOGIN
--------------
+## 🧾 DEFAULT LOGIN
+`
 Username: admin
 Password: admin123
+`
 
-HOW PAGE NAVIGATION WORKS
--------------------------
+## 🛠️ HOW PAGE NAVIGATION WORKS
 Every page uses the same index.php file.
 Examples:
 - index.php?page=login
@@ -43,8 +46,8 @@ Examples:
 - index.php?page=attendance
 - index.php?page=reports
 
-FEATURES
---------
+## 🚀 FEATURES
+
 1. Admin login and logout.
 2. Dashboard summary.
 3. Add, edit, view and delete employees.
@@ -53,11 +56,12 @@ FEATURES
 6. Update attendance for an employee on the same date.
 7. Filter reports by employee and department.
 
-IMPORTANT
----------
-- The website code is all in one PHP file.
-- CSS is internal inside the <style> tag in index.php.
-- database.sql is kept separate because MySQL database setup is imported through phpMyAdmin.
-- This beginner version does not use password encryption/hashing or CSRF tokens.
-- The demo password is stored as plain text so the login code is easy to understand.
-- Use only for local classroom practice. Plain-text passwords are not safe for a real website.
+## 👨‍💻 Author
+
+**Seshan Rodrigo**
+
+- LinkedIn: [seshan-rodrigo](https://www.linkedin.com/in/seshan-rodrigo-1279ba2b6/)
+- GitHub: [Seshan24](https://github.com/Seshan24)
+
+⭐ If you find this project useful, consider giving the repository a star!
+
