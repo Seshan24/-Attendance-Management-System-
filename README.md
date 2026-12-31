@@ -16,7 +16,7 @@
 
 ## 💾 INSTALLATION (XAMPP)
 
-`1. Install XAMPP.
+1. Install XAMPP.
 2. Start Apache and MySQL from the XAMPP Control Panel.
 3. Copy the attendance_system_single_page folder into:
    C:\xampp\htdocs\
@@ -24,7 +24,7 @@
 5. Select Import.
 6. Choose database.sql from this project folder and click Import.
 7. Open this address:
-   http://localhost/attendance_system/`
+   http://localhost/attendance_system/
 ## 🧾 DEFAULT LOGIN
 `
 Username: admin
